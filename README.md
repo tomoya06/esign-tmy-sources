@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/tomoya06/esign-tmy-sources/main/app.json
 ## 最近更新
 
 <!-- changelog:start -->
-### 2026-12-25 15:37 · schedule
+### 2026-12-26 01:06 · schedule
 
 | App | 结果 | 版本 |
 |---|---|---|
@@ -37,7 +37,7 @@ https://raw.githubusercontent.com/tomoya06/esign-tmy-sources/main/app.json
 | PhotosBackup | ✅ 无更新 | 0.4.1 |
 | RedditDeluxe | ✅ 无更新 | 2026.40.0 |
 | YTKACE | ✅ 无更新 | 1.3.1 |
-| RyukGram | 🔄 已更新 | 2.1.0 → 2.2.0 |
+| RyukGram | ✅ 无更新 | 2.2.0 |
 | SoundCloud | ✅ 无更新 | 8.85.0_NexaSCb5 |
 | AirCard | ✅ 无更新 | 1.3.2 |
 | PiliPlus | ✅ 无更新 | 2.2.1 |
@@ -45,7 +45,7 @@ https://raw.githubusercontent.com/tomoya06/esign-tmy-sources/main/app.json
 | Andarium | ✅ 无更新 | 1.3-20 |
 | 看剧AI | ⚠️ 同步失败（回落旧版本）（403 Client Error: Forbidden for url: https://www.kanju.ai/v1/app-downloads） | 0.1.2.6 |
 
-共 11 个 App：更新 1 · 无更新 9 · 失败 1 · 缺片段 0
+共 11 个 App：更新 0 · 无更新 10 · 失败 1 · 缺片段 0
 
 **[完整更新日志 →](CHANGELOG.md)**
 <!-- changelog:end -->
