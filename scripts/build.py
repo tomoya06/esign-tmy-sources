@@ -198,7 +198,19 @@ def _parse_alt_date(s):
     try:
         return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
     except (TypeError, ValueError):
-        return datetime(1970, 1, 1, tzinfo=timezone.utc)
+        pass
+    # 兼容上游写出的非标准日期（如 '2026-12-1' 缺前导零）：解析失败当 1970 会让 max(date)
+    # 永远选不中最新版本，先补零重试
+    m = re.match(r"^(\d{4})-(\d{1,2})-(\d{1,2})(?:[T ](.*))?$", str(s).strip())
+    if m:
+        try:
+            iso = f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+            if m.group(4):
+                iso += "T" + m.group(4).replace(" ", "T", 1)
+            return datetime.fromisoformat(iso)
+        except ValueError:
+            pass
+    return datetime(1970, 1, 1, tzinfo=timezone.utc)
 
 
 def pick_altstore(data, wanted_bid):
