@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/tomoya06/esign-tmy-sources/main/app.json
 ## 最近更新
 
 <!-- changelog:start -->
-### 2026-12-29 15:55 · schedule
+### 2026-12-30 01:45 · schedule
 
 | App | 结果 | 版本 |
 |---|---|---|
