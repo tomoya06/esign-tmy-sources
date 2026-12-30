@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/tomoya06/esign-tmy-sources/main/app.json
 ## 最近更新
 
 <!-- changelog:start -->
-### 2026-12-30 01:45 · schedule
+### 2026-12-30 15:40 · schedule
 
 | App | 结果 | 版本 |
 |---|---|---|
@@ -40,12 +40,12 @@ https://raw.githubusercontent.com/tomoya06/esign-tmy-sources/main/app.json
 | RyukGram | ✅ 无更新 | 2.2.0 |
 | SoundCloud | ✅ 无更新 | 8.85.0_NexaSCb5 |
 | AirCard | ✅ 无更新 | 1.3.2 |
-| PiliPlus | ✅ 无更新 | 2.2.2-pre2 |
-| Spotify | ✅ 无更新 | 9.2.2 |
+| PiliPlus | 🔄 已更新 | 2.2.2-pre2 → 2.2.2-pre3 |
+| Spotify | 🔄 已更新 | 9.2.2 → 9.2.10 |
 | Andarium | ✅ 无更新 | 1.4-27 |
 | 看剧AI | ⚠️ 同步失败（回落旧版本）（403 Client Error: Forbidden for url: https://www.kanju.ai/v1/app-downloads） | 0.1.2.6 |
 
-共 11 个 App：更新 0 · 无更新 10 · 失败 1 · 缺片段 0
+共 11 个 App：更新 2 · 无更新 8 · 失败 1 · 缺片段 0
 
 **[完整更新日志 →](CHANGELOG.md)**
 <!-- changelog:end -->
